@@ -1,0 +1,26 @@
+# =========================
+# Secrets — NEVER commit these
+# =========================
+src/main/resources/db.properties
+db.properties
+
+# =========================
+# Eclipse / IDE files
+# =========================
+.classpath
+.project
+.settings/
+*.launch
+
+# =========================
+# Build output
+# =========================
+build/
+target/
+*.class
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db

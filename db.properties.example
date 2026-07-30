@@ -1,0 +1,4 @@
+# Copy this file to src/main/resources/db.properties and fill in your credentials
+DB_URL=jdbc:mysql://localhost:3306/tap_foods
+DB_USERNAME=root
+DB_PASSWORD=YOUR_PASSWORD_HERE
