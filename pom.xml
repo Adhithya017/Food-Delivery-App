@@ -36,8 +36,19 @@
             <scope>provided</scope>
         </dependency>
 
-        <!-- MySQL and jBCrypt JARs are already in src/main/webapp/WEB-INF/lib
-             and will be automatically included in the WAR by Maven WAR plugin -->
+        <!-- MySQL JDBC Driver — needed for compilation AND runtime packaging -->
+        <dependency>
+            <groupId>mysql</groupId>
+            <artifactId>mysql-connector-java</artifactId>
+            <version>8.0.33</version>
+        </dependency>
+
+        <!-- jBCrypt — needed for RegisterServlet/LoginServlet compilation -->
+        <dependency>
+            <groupId>org.mindrot</groupId>
+            <artifactId>jbcrypt</artifactId>
+            <version>0.4</version>
+        </dependency>
 
 
     </dependencies>
