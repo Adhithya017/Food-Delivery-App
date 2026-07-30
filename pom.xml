@@ -28,7 +28,7 @@
             <scope>provided</scope>
         </dependency>
 
-        <!-- Jakarta JSP API -->
+        <!-- Jakarta JSP API (Tomcat 10 provides this at runtime) -->
         <dependency>
             <groupId>jakarta.servlet.jsp</groupId>
             <artifactId>jakarta.servlet.jsp-api</artifactId>
@@ -36,17 +36,9 @@
             <scope>provided</scope>
         </dependency>
 
-        <!-- JSTL (Jakarta Standard Tag Library) -->
-        <dependency>
-            <groupId>jakarta.servlet.jsp.jstl</groupId>
-            <artifactId>jakarta.servlet.jsp.jstl-api</artifactId>
-            <version>2.0.0</version>
-        </dependency>
-        <dependency>
-            <groupId>org.glassfish.web</groupId>
-            <artifactId>jakarta.servlet.jsp.jstl</artifactId>
-            <version>2.0.0</version>
-        </dependency>
+        <!-- MySQL and jBCrypt JARs are already in src/main/webapp/WEB-INF/lib
+             and will be automatically included in the WAR by Maven WAR plugin -->
+
 
     </dependencies>
 
